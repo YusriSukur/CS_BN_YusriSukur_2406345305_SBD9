@@ -105,7 +105,7 @@ export default function DownloadSection() {
 
 <div className="marquee">
   <div className="marquee-content">
-    🔥 Promo Besar! Diskon 90% • Gratis Ongkir • Cashback 🔥
+    🔥 Promo Besar! Diskon 90% • Gratis Ongkir • Cashback 🔥  🔥 Promo Gacorr! Diskon 99% • Kunjungi Sosmed Netlab • 🔥
   </div>
 </div>
       {/* YOUTUBR */}
