@@ -1,0 +1,89 @@
+.navbar {
+  background: linear-gradient(to right, #f8572c, #ff6a3d);
+  color: white;
+  font-family: sans-serif;
+}
+
+/* TOP BAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 40px;
+  font-size: 12px;
+}
+
+/* KIRI & KANAN */
+.top-left,
+.top-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* TEXT */
+.topbar span {
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* MAIN NAV */
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* SEARCH */
+.search-box {
+  display: flex;
+  width: 50%;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: black;
+}
+
+.search-box input::placeholder {
+  color: #999;
+}
+
+/* BUTTON SEARCH */
+.search-box button {
+  background: #ff5722;
+  color: white;
+  border: none;
+  padding: 0 15px;
+  cursor: pointer;
+}
+
+/* CART */
+.cart {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 13px;
+  padding-bottom: 10px;
+}

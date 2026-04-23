@@ -1,0 +1,40 @@
+.footer {
+  background: #f5f5f5;
+  padding: 40px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer {
+  padding: 50px 80px; /* 🔥 lebih lega */
+  background: orangered;
+}
+
+.footer h4 {
+  font-size: 35px; /* 🔥 gedein judul */
+  margin-bottom: 15px;
+  color: black;
+}
+
+.footer p,
+.footer a {
+  font-size: 25px; /* 🔥 gedein isi */
+  color: black;
+  margin: 6px 0;
+}
+
+.logo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+}
