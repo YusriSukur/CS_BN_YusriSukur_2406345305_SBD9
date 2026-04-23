@@ -7,7 +7,6 @@ export default function Navbar() {
   return (
     <div className="navbar">
 
-      {/* TOP BAR */}
       <div className="topbar">
         <div className="top-left">
           <span>Seller Centre</span>
@@ -24,16 +23,13 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* MAIN NAV */}
       <div className="main-nav">
 
-        {/* LOGO */}
         <div className="logo">
           <Image src="/image/shopee-logo.png" width={40} height={40} alt="logo" />
           <h2>Shopee</h2>
         </div>
 
-        {/* SEARCH */}
         <div className="search-box">
           <input 
             type="text" 
@@ -41,15 +37,12 @@ export default function Navbar() {
           />
           <button>🔍</button>
         </div>
-
-        {/* CART */}
         <div className="cart">
           🛒
         </div>
 
       </div>
 
-      {/* MENU */}
       <div className="menu">
         <span>Celana Pants</span>
         <span>Celana Perempuan Kekinian</span>

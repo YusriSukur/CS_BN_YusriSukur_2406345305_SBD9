@@ -60,16 +60,16 @@ export default function DownloadSection() {
   { img: "rumah.png", nama: "Rumah Minimalis", harga: "Rp 150.000.000", diskon: "-2%", rating: "4.8", terjual: "50+", lokasi: "Jakarta" },
   { img: "gunung.png", nama: "Wisata Gunung", harga: "Rp 500.000", diskon: "-18%", rating: "4.9", terjual: "1RB+", lokasi: "Bandung" },
   ];
-
+<img src="/image/foto-kamu.jpg" style="width:120px; border-radius:10px;" />
   return (
     <div className="download-page">
-
-      {/* HERO */}
       <div className="hero">
         <Image src="/image/banner.png" width={1200} height={500} alt="banner" />
       </div>
+<div className="download">
+  <p>Download Aplikasi</p>
 
-      {/* FITUR */}
+</div>
       <div className="fitur-menu">
   <div className="fitur-item">
     <img src="/image/bayar.png" />
@@ -91,7 +91,6 @@ export default function DownloadSection() {
     <p>Voucher</p>
   </div>
 
-  {/* 🔥 TAMBAHAN */}
   <div className="fitur-item">
     <img src="/image/tarik.png" />
     <p>Tarik Tunai</p>
@@ -108,7 +107,6 @@ export default function DownloadSection() {
     🔥 Promo Besar! Diskon 90% • Gratis Ongkir • Cashback 🔥  🔥 Promo Gacorr! Diskon 99% • Kunjungi Sosmed Netlab • 🔥
   </div>
 </div>
-      {/* YOUTUBR */}
       <div className="video-grid">
 
   <iframe src="https://www.youtube.com/embed/0M-vEPNnGt0"></iframe>
@@ -118,7 +116,6 @@ export default function DownloadSection() {
 
 <div className="produk-card" onClick={() => alert("Klik produk!")}></div>
 </div>
-      {/* PRODUK */}
       <div className="produk-section">
         <h2 className="produk-title">Produk Pilihan</h2>
 
@@ -128,7 +125,6 @@ export default function DownloadSection() {
 
               <div className="produk-flex">
 
-                {/* KIRI (GAMBAR) */}
                 <div className="produk-img">
                   <Image
                     src={`/image/${item.img}`}
@@ -137,8 +133,6 @@ export default function DownloadSection() {
                     alt={item.nama}
                   />
                 </div>
-
-                {/* KANAN (BOX ORANGE) */}
                 <div className="produk-info">
 
                   <div className="diskon">{item.diskon}</div>
@@ -162,7 +156,6 @@ export default function DownloadSection() {
         </div>
 
       </div>
-{/* PROMO */}
 <div className="promo">
   <Image src="/image/promo1.png" width={500} height={300} alt="" />
   <Image src="/image/promo3.png" width={500} height={300} alt="" />
@@ -170,6 +163,7 @@ export default function DownloadSection() {
   <Image src="/image/promo2.png" width={500} height={300} alt="" />
 </div>
     </div>
+    
   );
   
 }

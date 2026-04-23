@@ -3,17 +3,14 @@
   text-align: center; 
 }
 
-/* HERO */
 .hero { 
   padding: 20px; 
 }
 
-/* FITUR */
 .fitur { 
   margin-top: 20px; 
 }
 
-/* BUTTON */
 .download-btn { 
   background: #2f5bd3; 
   color: white; 
@@ -25,7 +22,6 @@
   cursor: pointer; 
 }
 
-/* PROMO */
 .promo { 
   display: grid; 
   grid-template-columns: repeat(2, 1fr); 
@@ -44,7 +40,6 @@
   transform: scale(1.05); 
 }
 
-/* TITLE */
 .title { 
   background: orange; 
   color: white; 
@@ -54,7 +49,6 @@
   margin-top: 40px; 
 }
 
-/* STEP */
 .step-box { 
   display: flex; 
   justify-content: center; 
@@ -69,7 +63,6 @@
   width: 200px; 
 }
 
-/* BUTTON BAWAH */
 .klaim { 
   background: #2f5bd3; 
   color: white; 
@@ -93,14 +86,12 @@
   color: #333; 
 }
 
-/* GRID */
 .produk-grid { 
   display: grid; 
   grid-template-columns: repeat(4, 1fr); 
   gap: 20px; 
 }
 
-/* CARD */
 .produk-card { 
   background: white; 
   padding: 15px; 
@@ -110,25 +101,21 @@
   cursor: pointer; 
 }
 
-/* 🔥 INI PALING PENTING (BIAR GAMBAR KELIATAN) */
 .produk-card img { 
   width: 100%; 
   height: 160px; 
   object-fit: contain; 
 }
 
-/* HOVER */
 .produk-card:hover { 
   transform: translateY(-5px); 
 }
 
-/* TEXT */
 .produk-card p { 
   font-size: 14px; 
   margin: 10px 0; 
 }
 
-/* HARGA */
 .produk-card span { 
   color: #ff5722; 
   font-weight: bold; 
@@ -138,8 +125,8 @@
    display: flex;
   justify-content: center;
   gap: 30px;
-  transform: translateY(-100px); /* 🔥 lebih turun */
-  max-width: 2210px;  /* 🔥 ini bikin dia ke tengah */
+  transform: translateY(-100px); 
+  max-width: 2210px; 
   margin: 120px auto 40px auto;
   transform: translateX(50px);
   
@@ -193,7 +180,7 @@
   grid-template-columns: repeat(6, 1fr);
   gap: 20px;
   width: 90%;
-  margin: -400px auto 40px auto; /* 🔥 ini yang bikin naik */
+  margin: -400px auto 40px auto; 
   z-index: 2;
   position: relative;
 }
@@ -216,13 +203,11 @@
 }
 
 
-/* GAMBAR */
 .fitur-item img {
   width: 110px;
   height: 110px;
 }
 
-/* TEXT */
 .fitur-item p { 
   font-size: 14px; 
   margin: 0; 
@@ -237,7 +222,6 @@
   margin-bottom: 20px; 
 }
 
-/* GRID VIDEO */
 .video-grid { 
   display: grid; 
   grid-template-columns: repeat(2, 1fr); 
@@ -246,7 +230,6 @@
   margin: auto; 
 }
 
-/* VIDEO */
 .video-grid iframe { 
   width: 100%; 
   height: 250px; 
@@ -298,7 +281,7 @@
   background: orange;
   color: white;
   padding: 15px 0;
-  font-size: 30px; /* 🔥 atur di sini */
+  font-size: 30px; 
 }
 
 .marquee-content {
@@ -317,8 +300,8 @@
 }
 .promo-diskon img {
   width: 100%;
-  height: 160px; /* 🔥 semua sama tinggi */
-  object-fit: cover; /* 🔥 biar portrait & landscape tetap rapi */
+  height: 160px; 
+  object-fit: cover; 
   border-radius: 15px;
 }
 .promo-diskon {
@@ -335,7 +318,7 @@
 .landscape {
   height: 140px;
 }
-/* styling gambar */
+
 .promo-diskon img {
   width: -10;
   height: 100%;

@@ -29,6 +29,7 @@ export default function Footer() {
 
         <div className="footer-col">
           <h4>Pembayaran</h4>
+          
           <div className="logo-grid">
             <Image src="/image/step1.png" width={60} height={40} alt="" />
             <Image src="/image/step2.png" width={60} height={40} alt="" />
